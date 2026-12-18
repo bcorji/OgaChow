@@ -1,4 +1,5 @@
 const mongoose = require('mongoose');
+const bcrypt = require('bcrypt');
 const userModel = require('../Model/UserModel');
 
 // Create a new user
