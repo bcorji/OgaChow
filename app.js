@@ -14,6 +14,10 @@ app.use(express.json());
 // User routes
 app.use("/api/users", userRoutes);
 
+app.get("/", (req, res) => {
+  res.send("Welcome to the OgaChow API");
+});
+
 // Start the server
 const PORT = process.env.PORT || 4050;
 app.listen(PORT, () => {
